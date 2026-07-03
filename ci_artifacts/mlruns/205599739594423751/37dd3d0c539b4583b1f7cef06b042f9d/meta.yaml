@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/MLProject/mlruns/205599739594423751/37dd3d0c539b4583b1f7cef06b042f9d/artifacts
+end_time: 1783063277183
+entry_point_name: ''
+experiment_id: '205599739594423751'
+lifecycle_stage: active
+run_id: 37dd3d0c539b4583b1f7cef06b042f9d
+run_name: bedecked-gull-119
+run_uuid: 37dd3d0c539b4583b1f7cef06b042f9d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783063267554
+status: 3
+tags: []
+user_id: runner
