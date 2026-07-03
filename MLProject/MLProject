@@ -1,0 +1,5 @@
+name: breast-cancer-msml-project
+
+entry_points:
+  main:
+    command: "python modelling.py"
