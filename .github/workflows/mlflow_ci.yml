@@ -38,7 +38,7 @@ jobs:
       - name: Run mlflow project
         run: |
           cd MLProject
-          mlflow run . --env-manager=local
+          mlflow run . --env-manager=local --experiment-name "CI Breast Cancer Classification - Simforianus Jonathan"
 
       - name: Get latest MLflow run_id
         run: |
